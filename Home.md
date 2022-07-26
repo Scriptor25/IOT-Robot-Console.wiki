@@ -4,5 +4,5 @@ With this wiki I hope to give you a brief overview of the things you can do with
 
 Structure:
 1. [Setup](https://github.com/ScriptorGames/IOT-Robot-Console/wiki/Setup)
-2. Contribute
+2. Help
 3. About this project
